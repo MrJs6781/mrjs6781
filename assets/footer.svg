@@ -1,0 +1,19 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="140" viewBox="0 0 1200 140" preserveAspectRatio="none">
+  <defs>
+    <linearGradient id="g" x1="0" y1="0" x2="1" y2="0">
+      <stop offset="0" stop-color="#38bdf8"/>
+      <stop offset="0.5" stop-color="#818cf8"/>
+      <stop offset="1" stop-color="#c084fc"/>
+    </linearGradient>
+    <style>
+      @keyframes drift{from{transform:translateX(0)}to{transform:translateX(-600px)}}
+      .w1{animation:drift 18s linear infinite}.w2{animation:drift 28s linear infinite}
+    </style>
+  </defs>
+  <g class="w2" opacity="0.35" fill="url(#g)">
+    <path d="M0 70 Q150 20 300 70 T600 70 T900 70 T1200 70 T1500 70 T1800 70 V140 H0Z"/>
+  </g>
+  <g class="w1" opacity="0.7" fill="url(#g)">
+    <path d="M0 95 Q150 55 300 95 T600 95 T900 95 T1200 95 T1500 95 T1800 95 V140 H0Z"/>
+  </g>
+</svg>
