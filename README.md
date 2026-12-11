@@ -145,10 +145,11 @@ Interactive 3D globe with smooth animations and clickable regions.
 
 <div align="center">
 
-<img height="170" src="https://github-readme-stats.vercel.app/api?username=MrJs6781&show_icons=true&theme=tokyonight&hide_border=true&count_private=true&rank_icon=github" alt="GitHub stats"/>
-<img height="170" src="https://github-readme-stats.vercel.app/api/top-langs/?username=MrJs6781&layout=compact&theme=tokyonight&hide_border=true&langs_count=8" alt="Top languages"/>
-
-<img src="https://streak-stats.demolab.com?user=MrJs6781&theme=tokyonight&hide_border=true" alt="Contribution streak"/>
+<img src="profile-summary-card-output/tokyonight/0-profile-details.svg" alt="Profile details" width="49%"/>
+<img src="profile-summary-card-output/tokyonight/3-stats.svg" alt="GitHub stats" width="49%"/>
+<img src="profile-summary-card-output/tokyonight/1-repos-per-language.svg" alt="Repos per language" width="49%"/>
+<img src="profile-summary-card-output/tokyonight/2-most-commit-language.svg" alt="Most used languages" width="49%"/>
+<img src="profile-summary-card-output/tokyonight/4-productive-time.svg" alt="Productive time" width="98%"/>
 
 </div>
 
