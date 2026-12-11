@@ -48,7 +48,7 @@
     <text class="tags a3" x="2" y="270" style="font-size:15px;fill:#64748b">5+ years  |  Open to remote  |  Neyshabur, Iran</text>
   </g>
 
-  <g class="card" transform="translate(850 70)">
+  <g transform="translate(850 70)"><g class="card">
     <rect width="290" height="170" rx="12" fill="#0b1020" fill-opacity="0.85" stroke="#ffffff" stroke-opacity="0.12"/>
     <circle cx="20" cy="20" r="5" fill="#ff5f56"/><circle cx="38" cy="20" r="5" fill="#ffbd2e"/><circle cx="56" cy="20" r="5" fill="#27c93f"/>
     <text class="code" x="20" y="62"><tspan class="k">const</tspan> dev = {</text>
@@ -56,5 +56,5 @@
     <text class="code" x="38" y="108">stack: [<tspan class="s">"React"</tspan>, <tspan class="s">"Next"</tspan>],</text>
     <text class="code" x="38" y="130">coffee: <tspan class="k">true</tspan><tspan class="cur p">▍</tspan></text>
     <text class="code" x="20" y="152">};</text>
-  </g>
+  </g></g>
 </svg>
